@@ -1,0 +1,280 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 30;
+  box-sizing: border-box;
+  font-family: "Arial", sans-serif;
+}
+
+body {
+  background: #222628;
+  color: #e2d2dd;
+}
+
+/* Grid Layout */
+.container {
+  margin-left: 280px; /* leave space for sidebar */
+  padding: 20px;
+}
+
+
+/* Sidebar (Floating Card Style) */
+/* Sidebar (Floating Card Style) */
+.sidebar {
+  position: fixed;
+  top: 50%;
+  left: 20px;
+  transform: translateY(-50%);
+  background: #b9c2c4;
+  padding: 20px;
+  width: 240px;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(92, 103, 220, 0.4);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* Sidebar text colors */
+.sidebar h2 {
+  color: #473194; /* Name text */
+}
+
+.sidebar p {
+  color: #652f2f; /* General sidebar text */
+}
+
+.sidebar .contact-info p {
+  color: #336693; /* Email, phone, location */
+}
+
+.sidebar .social a {
+  color: #ff4081; /* Social links/icons */
+  text-decoration: none;
+}
+
+
+
+
+
+.profile {
+  text-align: center;
+}
+.profile img {
+  width: 100px;
+  border-radius: 50%;
+}
+.profile h2 {
+  margin-top: 10px;
+  font-size: 20px;
+}
+.profile p {
+  font-size: 14px;
+  color: #bbb;
+}
+
+.contact-info {
+  font-size: 14px;
+  margin-top: 20px;
+  color: #ddd;
+}
+
+.social {
+  margin-top: 20px;
+  text-align: center;
+}
+.social a {
+  margin: 0 6px;
+  font-size: 18px;
+  text-decoration: none;
+  color: #fff;
+}
+
+/* Right Content */
+.content {
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.navbar {
+  margin-bottom: 20px;
+}
+.navbar a {
+  margin-right: 20px;
+  text-decoration: none;
+  color: #aaa;
+  font-weight: bold;
+  padding-bottom: 5px;
+}
+.navbar a.active {
+  color: #fff;
+  border-bottom: 2px solid #ffd700;
+}
+
+.about p {
+  margin-top: 10px;
+  line-height: 1.6;
+  color: #ccc;
+}
+
+/* Grid for What I Do */
+.what-i-do .grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.card {
+  background: #333;
+  padding: 15px;
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-6px);
+}
+.card h3 {
+  margin-bottom: 8px;
+  font-size: 18px;
+}
+
+/* Contact Page */
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 20px;
+}
+.contact input,
+.contact textarea {
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  outline: none;
+}
+.contact button {
+  background: #c3a709;
+  color: #000;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.contact button:hover {
+  background: #ffcc00;
+}
+
+/* Contact Page Layout */
+.contact-container {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 20px;
+  padding: 40px;
+  background: #1c1c1c;
+  color: white;
+  min-height: 100vh;
+}
+
+/* Left Side (Info Card) */
+.contact-info {
+  background: #2a2a2a;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+.contact-info img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid #ffcc00;
+  margin-bottom: 15px;
+}
+
+.contact-info h2 {
+  margin: 10px 0;
+  color: #ffcc00;
+}
+
+.contact-info .role {
+  color: #aaa;
+  margin-bottom: 20px;
+}
+
+.contact-info ul {
+  list-style: none;
+  padding: 0;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+/* Right Side (Form Card) */
+.contact-form {
+  background: #2a2a2a;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+.contact-form h1 {
+  margin-bottom: 20px;
+  color: #ffcc00;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #ddd;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  background: #333;
+  color: #fff;
+  font-size: 14px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border: 2px solid #ffcc00;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 12px;
+  background: #ffcc00;
+  color: #000;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #e6b800;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #111;
+  color: #aaa;
+}
+
